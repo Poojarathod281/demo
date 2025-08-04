@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url("https://t4.ftcdn.net/jpg/01/28/98/53/360_F_128985367_mNdX0b56w6OcgiyUDnZwukpK1bkpfWwI.jpg");
+            background-size: cover;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        #solar {
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+
+        .sun {
+            background-image: url("https://thumbs.dreamstime.com/b/sun-outer-space-solar-system-star-illustration-sun-outer-space-hot-molten-rock-star-solar-system-cosmos-153808074.jpg");
+            background-size: cover;
+            height: 150px;
+            width: 150px;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+        }
+
+        .orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            border: 1px solid white;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            animation: rotate linear infinite;
+        }
+
+        @keyframes rotate {
+            to {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
+        }
+
+        .planet {
+            height: 40px;
+            width: 40px;
+            background-size: cover;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        
+        #orbit1 { height: 200px; width: 200px; animation-duration: 6s; }
+        #orbit2 { height: 300px; width: 300px; animation-duration: 8s; }
+        #orbit3 { height: 400px; width: 400px; animation-duration: 10s; }
+        #orbit4 { height: 500px; width: 500px; animation-duration: 12s; }
+        #orbit5 { height: 600px; width: 600px; animation-duration: 14s; }
+        #orbit6 { height: 700px; width: 700px; animation-duration: 16s; }
+        #orbit7 { height: 800px; width: 800px; animation-duration: 18s; }
+        #orbit8 { height: 900px; width: 900px; animation-duration: 20s; }
+
+        
+        #mercury { background-image: url("https://thumbs.dreamstime.com/b/mercury-planet-set-isolated-white-background-detailed-images-representing-space-exploration-366196871.jpg"); }
+        #venus   { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1REx6QYitAlBvfZTqgCoYbOkPOih2-V23cA&s"); }
+        #earth   { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqfwjJRb1p8z2Ip8Kd9oxnUnjm_wtJEnEQWQ&s"); }
+        #mars    { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKDZgTvx3ZYX3WF_HvGqqHQc4qPsU37qYtng&s"); }
+        #jupiter { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3nL_U8APW9EKvS3pZt_U8U6iFzyhNdqMQyg&s"); }
+        #saturn  { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXGxbyjcWGbzWgDIfFVKcbEuxRNH_ZG3T1IA&s"); }
+        #uranus  { background-image: url("https://th.bing.com/th/id/OIP.EgLg2ja5C_Q3ZsmbOzwd2QAAAA?w=189&h=189&c=7&r=0&o=5&dpr=1.5&pid=1.7"); }
+        #neptune { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9OWn4Wz1EzpQAy3al2S7A0mhwvL_fyfStTw&s"); }
+    </style>
+</head>
+<body>
+    <div id="solar">
+        <div class="sun"></div>
+
+        <div id="orbit1" class="orbit">
+            <div id="mercury" class="planet"></div></div>
+        <div id="orbit2" class="orbit">
+            <div id="venus" class="planet"></div></div>
+        <div id="orbit3" class="orbit">
+            <div id="earth" class="planet"></div></div>
+        <div id="orbit4" class="orbit">
+            <div id="mars" class="planet"></div></div>
+        <div id="orbit5" class="orbit">
+            <div id="jupiter" class="planet"></div></div>
+        <div id="orbit6" class="orbit">
+            <div id="saturn" class="planet"></div></div>
+        <div id="orbit7" class="orbit">
+            <div id="uranus" class="planet"></div></div>
+        <div id="orbit8" class="orbit">
+            <div id="neptune" class="planet"></div></div>
+    </div>
+</body>
+</html>
